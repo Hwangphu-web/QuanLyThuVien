@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuanLyThuVien", "QuanLyThuVien\QuanLyThuVien.csproj", "{08D0E7BE-B657-46C9-AD00-4C1B3D22B1CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KioskThuVien", "KioskThuVien\KioskThuVien.csproj", "{83377AF8-7D04-40DB-8C64-F4C2B51A22FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{08D0E7BE-B657-46C9-AD00-4C1B3D22B1CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08D0E7BE-B657-46C9-AD00-4C1B3D22B1CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08D0E7BE-B657-46C9-AD00-4C1B3D22B1CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08D0E7BE-B657-46C9-AD00-4C1B3D22B1CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83377AF8-7D04-40DB-8C64-F4C2B51A22FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83377AF8-7D04-40DB-8C64-F4C2B51A22FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83377AF8-7D04-40DB-8C64-F4C2B51A22FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83377AF8-7D04-40DB-8C64-F4C2B51A22FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6054A04-A890-4A24-AC68-79DAA0A7E4EA}
+	EndGlobalSection
+EndGlobal
